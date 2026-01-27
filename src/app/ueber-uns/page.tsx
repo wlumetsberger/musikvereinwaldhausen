@@ -90,7 +90,6 @@ export default function UeberUnsPage() {
           { name: "Anika Achleitner" },
           { name: "Johanna Wagner"},
           { name: "Klara Berger" },
-          { name: "Leni Berger" },
           { name: "Magdalena Tober" }
         ]
       },
@@ -99,7 +98,7 @@ export default function UeberUnsPage() {
       members: [
         { name: "Anna Berger" },
         { name: "Doris Grufeneder" },
-        { name: "Judith Leitner" },
+        { name: "Judith Fröschl" },
         { name: "Martina Wurzer" },
         { name: "Notburga Aigner" },
         { name: "Romana Fasching" },
@@ -139,7 +138,7 @@ export default function UeberUnsPage() {
     {
       name: "Saxophon",
       members: [
-        { name: "Corinna Wiesinger" },
+        { name: "Corinna Weilig" },
         { name: "David Freinschlag" },
         { name: "Erhard Meindl" },
         { name: "Fritz Buchinger" },

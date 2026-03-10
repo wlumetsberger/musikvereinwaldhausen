@@ -1,4 +1,11 @@
 [
+        {
+        "articleId": "71",
+        "titel": "Einladung zum Frühlingskonzert",
+        "sample": "28. März 2026 - 19:30 Uhr - Turnsaal MS Waldhausen",
+        "pictureUrl": "../images/articles/EinladungKonzert28032026.jpeg",
+        "text": "Mit unserem jährlichen Frühlingskonzert möchten wir Sie herzlich einladen, einen musikalischen Abend voller Freude und Unterhaltung zu erleben. Neben unserem Jugendorchester werden auch verschiedene Solisten auftreten, die ein abwechslungsreiches Programm präsentieren. Wir freuen uns auf Ihr Kommen und einen unvergesslichen Abend voller Musik."
+    },
     {
         "articleId": "69",
         "titel": "Weihnachtskonzert Waldis",

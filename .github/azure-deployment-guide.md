@@ -65,13 +65,13 @@ jobs:
     runs-on: ubuntu-latest
     name: Build and Deploy Job
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
         with:
           submodules: true
       - name: Set up Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v4
         with:
-          node-version: 18
+          node-version: 20.20.0
       - name: Build And Deploy
         id: builddeploy
         uses: Azure/static-web-apps-deploy@v1
@@ -83,7 +83,7 @@ jobs:
           output_location: "out"
           app_build_command: "npm run build"
         env:
-          NODE_VERSION: 18
+          NODE_VERSION: 20.20.0
 ```
 
 ### 4. Domain-Konfiguration (optional)
